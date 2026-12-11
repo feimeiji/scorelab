@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ScoreLab Studio · scorelab.me</title>
+  <title>ScoreLab Studio · scorelab.uno</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script>
     if (window.tailwind) {
@@ -103,7 +103,7 @@
       <div>
         <div class="flex items-center gap-2">
           <span class="font-extrabold text-lg tracking-tight text-slate-900">ScoreLab Studio</span>
-          <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-slate-100 text-slate-600 border border-slate-200">scorelab.me</span>
+          <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-slate-100 text-slate-600 border border-slate-200">scorelab.uno</span>
         </div>
         <p class="text-[11px] text-slate-500">独立开发和运营创意网站的初创工作室</p>
       </div>
@@ -114,12 +114,12 @@
           <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
           <span>webguys.cc</span>
         </a>
-        <button id="topMatrixEveryBtn" type="button" class="px-2.5 py-1 rounded-xl text-xs font-semibold text-slate-600 hover:bg-white hover:text-violet-600 transition flex items-center gap-1 cursor-pointer">
-          <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+        <a href="https://everystart.asia" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-xl text-xs font-semibold text-slate-700 hover:bg-white hover:text-violet-600 transition flex items-center gap-1">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
           <span>everystart.asia</span>
-        </button>
+        </a>
         <span class="px-2.5 py-1 rounded-xl text-xs font-bold bg-gradient-to-r from-blue-600 to-violet-600 text-white shadow-sm">
-          scorelab.me (当前)
+          scorelab.uno (当前)
         </span>
       </div>
     </div>
@@ -214,26 +214,26 @@
           <div class="rounded-3xl bg-white/90 border border-violet-100 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between gap-4">
             <div class="space-y-2">
               <div class="flex items-center justify-between">
-                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-100 text-amber-700">待上线</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-700">已上线</span>
                 <span class="text-xs font-mono text-slate-400">02</span>
               </div>
               <h3 class="text-lg font-extrabold text-slate-900">everystart.asia</h3>
               <div class="text-xs font-semibold text-violet-600">起始页 · 导航</div>
-              <p class="text-xs text-slate-600 leading-relaxed">轻量导航、文学库与每日一句沉浸式起始页，目前正在筹备上线中。</p>
+              <p class="text-xs text-slate-600 leading-relaxed">轻量导航、文学库与每日一句沉浸式起始页，现已正式上线。</p>
             </div>
-            <button id="cardMatrixEveryBtn" type="button" class="w-full py-2.5 px-4 rounded-2xl bg-violet-50 hover:bg-violet-100 text-violet-700 text-xs font-semibold text-center transition cursor-pointer">
-              查看 everystart.asia 预告
-            </button>
+            <a href="https://everystart.asia" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-2xl bg-violet-600 hover:bg-violet-700 text-white text-xs font-semibold text-center transition">
+              立即进入 everystart.asia ↗
+            </a>
           </div>
 
-          <!-- Site 3: scorelab.me -->
+          <!-- Site 3: scorelab.uno -->
           <div class="rounded-3xl bg-gradient-to-br from-blue-600/10 via-violet-500/10 to-pink-500/10 border-2 border-indigo-400/60 p-5 shadow-sm flex flex-col justify-between gap-4">
             <div class="space-y-2">
               <div class="flex items-center justify-between">
                 <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-indigo-600 text-white">当前官网</span>
                 <span class="text-xs font-mono text-indigo-500">03</span>
               </div>
-              <h3 class="text-lg font-extrabold gradient-brand">scorelab.me</h3>
+              <h3 class="text-lg font-extrabold gradient-brand">scorelab.uno</h3>
               <div class="text-xs font-semibold text-pink-600">工作室官网 · 轻量小游戏 · 反馈与转发</div>
               <p class="text-xs text-slate-700 leading-relaxed">ScoreLab Studio 官方门户，内置《彩票模拟器》小游戏、QQ 群反馈与分享卡片生成器。</p>
             </div>
@@ -449,7 +449,7 @@
       <div class="flex items-center gap-3">
         <a href="https://webguys.cc" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600 font-medium">webguys.cc</a>
         <span>·</span>
-        <span>everystart.asia (待上线)</span>
+        <a href="https://everystart.asia" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600 font-medium">everystart.asia</a>
         <span>·</span>
         <span class="font-semibold text-indigo-600">QQ 群：1137407069</span>
       </div>
@@ -574,14 +574,7 @@
         btn.addEventListener("click", () => switchPage(btn.getAttribute("data-jump")));
       });
 
-      function showEverystartNotice() {
-        openInfoModal(
-          "everystart.asia（待上线）",
-          "everystart.asia 是 ScoreLab Studio 规划中的第二款产品——轻量导航、文学库与每日一句起始页，目前处于待上线阶段，敬请期待！"
-        );
-      }
-      document.getElementById("topMatrixEveryBtn").addEventListener("click", showEverystartNotice);
-      document.getElementById("cardMatrixEveryBtn").addEventListener("click", showEverystartNotice);
+
 
       function shuffle(arr) {
         const a = arr.slice();
@@ -794,7 +787,7 @@
           showToast("请先填写反馈内容");
           return;
         }
-        const formatted = `【ScoreLab Studio 反馈 - ${type}】\n${content}\n（来自 scorelab.me · QQ群 1137407069）`;
+        const formatted = `【ScoreLab Studio 反馈 - ${type}】\n${content}\n（来自 scorelab.uno · QQ群 1137407069）`;
         copyText(formatted, "已复制反馈文案！请打开 QQ 群 1137407069 粘贴发送");
       });
 
@@ -827,7 +820,7 @@
 
         ctx.fillStyle = "#4f46e5";
         ctx.font = "bold 16px sans-serif";
-        ctx.fillText("ScoreLab Studio · scorelab.me", 56, 76);
+        ctx.fillText("ScoreLab Studio · scorelab.uno", 56, 76);
 
         ctx.fillStyle = "#0f172a";
         ctx.font = "bold 30px sans-serif";
@@ -852,7 +845,7 @@
 
         ctx.fillStyle = "#1e293b";
         ctx.font = "bold 16px sans-serif";
-        ctx.fillText("网站矩阵：webguys.cc (主站) · everystart.asia (起始页) · scorelab.me (官网)", 76, 294);
+        ctx.fillText("网站矩阵：webguys.cc (主站) · everystart.asia (起始页) · scorelab.uno (官网)", 76, 294);
         ctx.fillStyle = "#4f46e5";
         ctx.font = "bold 18px sans-serif";
         ctx.fillText("官方反馈交流 QQ 群：1137407069", 76, 330);
